@@ -1,0 +1,645 @@
+{
+  "evaluation": "final held-out test inference; no training or calibration fitting",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "python_version": "3.13.18",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "batch_size": 64,
+  "ece_bins": 15,
+  "processed_test_sha256": "854d6c199b17182ef73187f29498e3dde08730f5b37abebb652b52d54177e026",
+  "full_vocabulary_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+  "split_audit": {
+    "split_clip_event_counts": {
+      "train": {
+        "clips": 154,
+        "raw_events": 4397
+      },
+      "val": {
+        "clips": 34,
+        "raw_events": 835
+      },
+      "test": {
+        "clips": 33,
+        "raw_events": 983
+      }
+    },
+    "source_video_counts": {
+      "train": 126,
+      "val": 28,
+      "test": 27
+    },
+    "source_video_overlap_counts": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "test_dataset_summary": {
+    "clips": 33,
+    "single_target_events": 974,
+    "prediction_samples": 942,
+    "first_event_targets_skipped": 32,
+    "ambiguous_events": 2,
+    "events_without_target": 7,
+    "verb_oov_samples": 51,
+    "noun_oov_samples": 134
+  },
+  "checkpoint_count_inference_runs": 65,
+  "checkpoints": [
+    {
+      "condition": "M2_mlp",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/M2_mlp/seed_42/M2_mlp_best.pt",
+      "checkpoint_sha256": "a5122bbd173935a20d5cac384b5ea855b2d9e08010b17c0735fc4db3ec0095f9",
+      "parameters_total": 312200,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 8
+    },
+    {
+      "condition": "M2_mlp",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/M2_mlp/seed_123/M2_mlp_best.pt",
+      "checkpoint_sha256": "90be9c833bfac6f5b1c7eb85cf40769083319dc71b316f627c3a5b3014e761eb",
+      "parameters_total": 312200,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 8
+    },
+    {
+      "condition": "M2_mlp",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/M2_mlp/seed_456/M2_mlp_best.pt",
+      "checkpoint_sha256": "b42302a6404da54c2885307383853bdd93b359fcb1f02b7af415d9b6584c5da8",
+      "parameters_total": 312200,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 8
+    },
+    {
+      "condition": "M2_mlp",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/M2_mlp/seed_789/M2_mlp_best.pt",
+      "checkpoint_sha256": "48a5f9ab17f24ea54f175f9bf8ee3941cf1f8d2f9fadc48a88efac9a917af944",
+      "parameters_total": 312200,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 10
+    },
+    {
+      "condition": "M2_mlp",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/M2_mlp/seed_2026/M2_mlp_best.pt",
+      "checkpoint_sha256": "ed00b97f749e14371b27f7974ce2b234ac97ef7990c4af66e4b3b402b2e26e80",
+      "parameters_total": 312200,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 8
+    },
+    {
+      "condition": "Q1_M3_parameter_matched",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M3_parameter_matched/seed_42/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "7b105d83935f0996d8570efe7fd351ecaed419f8ac7f5354e97cdee18da96900",
+      "parameters_total": 703321,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 6
+    },
+    {
+      "condition": "Q1_M4_all_relationships",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M4_relational/seed_42/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "59746377cb68c343714d8ce53346b468d24ce41b1c6b504e8d91f24cda77e533",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 17
+    },
+    {
+      "condition": "Q1_M3_parameter_matched",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M3_parameter_matched/seed_123/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "234ede25672c9c22f87dbe42471eb1f73ec974dc8595257c81b5df06ac803e90",
+      "parameters_total": 703321,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 9
+    },
+    {
+      "condition": "Q1_M4_all_relationships",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M4_relational/seed_123/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "f0777faa2d3b1bfdd0d8bc2cecaf3852729a823aed12add035e8c3e17d939140",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 19
+    },
+    {
+      "condition": "Q1_M3_parameter_matched",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M3_parameter_matched/seed_456/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "a5fe21bc2f9f513621a73216741e24fecdf14e4501d2813bf8121b43306f1a8e",
+      "parameters_total": 703321,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 5
+    },
+    {
+      "condition": "Q1_M4_all_relationships",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M4_relational/seed_456/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "96b9a3c5efdee1b938d5792c6f8226c49c419938326059923cc3ac3e1106c399",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 30
+    },
+    {
+      "condition": "Q1_M3_parameter_matched",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M3_parameter_matched/seed_789/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "620d76dc1112e39c9051c1d77f5cacc38de2995adcd15aafcbe390da183381c9",
+      "parameters_total": 703321,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 6
+    },
+    {
+      "condition": "Q1_M4_all_relationships",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M4_relational/seed_789/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "1719995a0d0e800abf997055da58a278a85cbb59940236dd0d8ddd42db0d511b",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 27
+    },
+    {
+      "condition": "Q1_M3_parameter_matched",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M3_parameter_matched/seed_2026/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "083274eeff69c80f870d349cdae693944e0d05aa80a541d853258beafedf621a",
+      "parameters_total": 703321,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 6
+    },
+    {
+      "condition": "Q1_M4_all_relationships",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q1_parameter_matched/M4_relational/seed_2026/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "3a07c68bc6ae3d854d669f9ffa7f626b4a8d8bcfb82dddcacbd3f860d06d9aa4",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 18
+    },
+    {
+      "condition": "Q2_M5_no_decay",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_no_decay/seed_42/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "6193e2ec2e0b08f6a163c4b579a8d5c1e563b16af048fee71a37c3a3479bbd96",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 17
+    },
+    {
+      "condition": "Q2_M5_with_decay",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_with_decay/seed_42/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "02335052e4b86215f37e57961489654be86598a9d8027026e928faea3375d89c",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 22
+    },
+    {
+      "condition": "Q2_M5_no_decay",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_no_decay/seed_123/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "8e9517783e41d0410830b6851f4beeefeb2cb5d0cf8d0e0d1419b70fc5133eba",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 19
+    },
+    {
+      "condition": "Q2_M5_with_decay",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_with_decay/seed_123/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "64b078ecc9cb04af046fbe3d7e519d475b732b8bfd6cff23744a894b6f4bb750",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 31
+    },
+    {
+      "condition": "Q2_M5_no_decay",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_no_decay/seed_456/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "0a04bc966bd97e67ea6142c45b4004b7a03da6087c2e08383cd2bffa0e13addb",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 25
+    },
+    {
+      "condition": "Q2_M5_with_decay",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_with_decay/seed_456/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "407dacfa8a5fb90b76429529e6715b2dcd58a20b9ac4ea3dd8dca56a859111c7",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 30
+    },
+    {
+      "condition": "Q2_M5_no_decay",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_no_decay/seed_789/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "3c3503264a7bb283b066ea5c1122ad77b3daf5467e5204691e5667017b37cbb8",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 27
+    },
+    {
+      "condition": "Q2_M5_with_decay",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_with_decay/seed_789/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "15aa150470cc46f569a480a18cfad5b47d44a461e3c762520906f41e62690226",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 27
+    },
+    {
+      "condition": "Q2_M5_no_decay",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_no_decay/seed_2026/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "be004d9582b0c4c78ee7858f14eeef2b8d91a314ec42b0567a845d84c86d7383",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 18
+    },
+    {
+      "condition": "Q2_M5_with_decay",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q2_time_decay_control/M5_with_decay/seed_2026/M5_time_aware_gnn_best.pt",
+      "checkpoint_sha256": "55996019c593487bb8733da4cb423d28c726bcd196be36b7b5ec94b287a9d08e",
+      "parameters_total": 703880,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 29
+    },
+    {
+      "condition": "Q3_25_M3",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M3_parameter_matched/seed_42/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "5073a8ddf3213b6ca236a64c4c8af363f704bca37fac5ceae6c74c8b6df27673",
+      "parameters_total": 623033,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 8
+    },
+    {
+      "condition": "Q3_25_M4",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M4_relational/seed_42/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "dc052bc54dc1d2785bcb6b6152c9fe693c516955fbd4c6c1dafde95d504db627",
+      "parameters_total": 657137,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 24
+    },
+    {
+      "condition": "Q3_25_M3",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M3_parameter_matched/seed_123/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "a6a276482aaa9ebe58ea3100cdaf9e74c94e617393b1c31b28f495280f1172eb",
+      "parameters_total": 623033,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 8
+    },
+    {
+      "condition": "Q3_25_M4",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M4_relational/seed_123/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "50688342d12a26963df1bfcc8c2af2d20c499851d4d51f95ba7755a6a21fd927",
+      "parameters_total": 657137,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 26
+    },
+    {
+      "condition": "Q3_25_M3",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M3_parameter_matched/seed_456/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "8e77a25a049ebe580897db77bab32d6c9fb3d356679d0606ea25aa28e5323fa3",
+      "parameters_total": 623033,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 9
+    },
+    {
+      "condition": "Q3_25_M4",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M4_relational/seed_456/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "8370a197bde20db57342361f5610b16565c4678cbddb2498ccaef6a3d5f76ba6",
+      "parameters_total": 657137,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 25
+    },
+    {
+      "condition": "Q3_25_M3",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M3_parameter_matched/seed_789/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "7344885a6a78419b3ea8650b7b335a206eca1cbf77736eccadf8e395f22d1a13",
+      "parameters_total": 623033,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 8
+    },
+    {
+      "condition": "Q3_25_M4",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M4_relational/seed_789/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "fcb03b76eeabd07291f573fc00fcc6be31df7ea07f3c4c01bec2a2f2af88d98b",
+      "parameters_total": 657137,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 28
+    },
+    {
+      "condition": "Q3_25_M3",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M3_parameter_matched/seed_2026/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "8c425fa03ddd5efc5378ae9d34cebd7d873d9ddf9a878f50a457ed19cf324242",
+      "parameters_total": 623033,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 10
+    },
+    {
+      "condition": "Q3_25_M4",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M4_relational/seed_2026/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "0c5a86c88a493d9d71c8a6617036a3a18f9a576f11ceb9f001a3c3d874c38fac",
+      "parameters_total": 657137,
+      "vocabularies_sha256": "781dc34cffbe7f8777e0093028a542e82355d7fe1ce3feb654e9863f44abac67",
+      "best_epoch": 25
+    },
+    {
+      "condition": "Q3_50_M3",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M3_parameter_matched/seed_42/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "7eff042897c8096c1ab6b8958c0e9f666ab197ed49831fd2d215937a95e7c528",
+      "parameters_total": 657369,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 8
+    },
+    {
+      "condition": "Q3_50_M4",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M4_relational/seed_42/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "8151fb29dbb42eff75ecba3740b6a4be811321594388722e58433b79fc31e839",
+      "parameters_total": 677198,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 21
+    },
+    {
+      "condition": "Q3_50_M3",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M3_parameter_matched/seed_123/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "4638c8a62ac3e990a892855e195f34e02851a517290499383f6c56e7ec1ed0d9",
+      "parameters_total": 657369,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 6
+    },
+    {
+      "condition": "Q3_50_M4",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M4_relational/seed_123/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "2e3aa6638017947caae17b68dcce63383161ecbf6d25a2b94715f7d406cc29b8",
+      "parameters_total": 677198,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 19
+    },
+    {
+      "condition": "Q3_50_M3",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M3_parameter_matched/seed_456/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "25305cbb5b20ba3e0f3378544f3d5c57844e43ac025ba790b42f08d0f03498a0",
+      "parameters_total": 657369,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 7
+    },
+    {
+      "condition": "Q3_50_M4",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M4_relational/seed_456/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "be67c2ac6f189de65fa1a5262c7fa4ccd085c6584db8a23e946019815fc405e1",
+      "parameters_total": 677198,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 24
+    },
+    {
+      "condition": "Q3_50_M3",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M3_parameter_matched/seed_789/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "917096be0faf52a3357ffe0a98070842461f560ffd3d0880e7062cc37c10c57d",
+      "parameters_total": 657369,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 8
+    },
+    {
+      "condition": "Q3_50_M4",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M4_relational/seed_789/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "c4becc74cdfe29bc32d9f222ad1a9c587d6bebcab360876997385da913462149",
+      "parameters_total": 677198,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 24
+    },
+    {
+      "condition": "Q3_50_M3",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M3_parameter_matched/seed_2026/M3_flat_gru_best.pt",
+      "checkpoint_sha256": "443971ae843f3c45a7451a1f4c24553fb739ab477f700f6f2c6a908febe98495",
+      "parameters_total": 657369,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 8
+    },
+    {
+      "condition": "Q3_50_M4",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M4_relational/seed_2026/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "35132271f386c71ae4e2fc0f99585e99290ee86814036ec7b3986017081d15f3",
+      "parameters_total": 677198,
+      "vocabularies_sha256": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+      "best_epoch": 17
+    },
+    {
+      "condition": "Q4_no_with",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_with/seed_42/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "9eddb52edf5ee1d77d3f3c5212d2c8537b4febdea6eef5e4631bacac5470718b",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 27
+    },
+    {
+      "condition": "Q4_no_with",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_with/seed_123/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "adb74bc47c0a295ca820cab02c49ade763e0eb2cf072e9463650841beea27303",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 18
+    },
+    {
+      "condition": "Q4_no_with",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_with/seed_456/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "3a9596c832458924391d4513602cc06f4d060c2dcd8c6d888a3f9e5e19ace04c",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 26
+    },
+    {
+      "condition": "Q4_no_with",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_with/seed_789/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "e2cb65b5d793c4027aee8a0ba624cdd09e4c563f818457f418e08eba39e8d7a2",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 13
+    },
+    {
+      "condition": "Q4_no_with",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_with/seed_2026/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "b4865357a5d67d0ef39b010c1f734271a9bc1b06bca8014198245bbe55b9dfba",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 17
+    },
+    {
+      "condition": "Q4_no_from",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_from/seed_42/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "48f187c3149051c3027d67f88ded54eef35e8580e3b693bdfaed67846f5970f6",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 23
+    },
+    {
+      "condition": "Q4_no_from",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_from/seed_123/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "ae242f03b522c93cb99ba53f6a9b7311f7ff34456fd976149e10270977a28920",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 18
+    },
+    {
+      "condition": "Q4_no_from",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_from/seed_456/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "b42f83fcaea228befbad37d4ed7c16f3b96f1a5962f3bb652b541e2f0d6d31ea",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 25
+    },
+    {
+      "condition": "Q4_no_from",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_from/seed_789/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "90e02784efd85fa5d725d9cb815722ed0e5e74f51ba2643e22b5dbc514184030",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 25
+    },
+    {
+      "condition": "Q4_no_from",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_from/seed_2026/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "c9c86003e442df6808f7bc49b4227ea01decf644175f8a10854b9cbb2ba7fa0a",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 24
+    },
+    {
+      "condition": "Q4_no_spatial",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_spatial/seed_42/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "c8f30bbceca2b593bf8b819b6e9a553d183c628fdeb3eff8db9fa66526278b9d",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 16
+    },
+    {
+      "condition": "Q4_no_spatial",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_spatial/seed_123/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "4202054327396078634c64a025bfa29b826d672de266f95488d5911d459eaf90",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 23
+    },
+    {
+      "condition": "Q4_no_spatial",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_spatial/seed_456/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "4c695e3508876a8201e9148aea00813fd55b9f9dc402690f5b7448a048c9ffeb",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 21
+    },
+    {
+      "condition": "Q4_no_spatial",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_spatial/seed_789/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "181a4c6263871bc425505fec2d86d3a931385e17282026c1b7a2ae82b75829fc",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 22
+    },
+    {
+      "condition": "Q4_no_spatial",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/no_spatial/seed_2026/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "c60f1f7ebbb8ca087432ce8c5d5154fb448ebf8bd976249cc42efcd1722c763a",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 24
+    },
+    {
+      "condition": "Q4_core_only",
+      "seed": 42,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/core_only/seed_42/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "183e26e46dd8bccd0e44584bbf6dccb7e6411ef568e8b3325b3e6ae77b67bf3d",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 12
+    },
+    {
+      "condition": "Q4_core_only",
+      "seed": 123,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/core_only/seed_123/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "56f92a5b2e355637bb8a89466a8ae539bdfa27122f994ad0ce33d2486f676e95",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 27
+    },
+    {
+      "condition": "Q4_core_only",
+      "seed": 456,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/core_only/seed_456/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "36dd9b38d7ab8210b4984d92f8df4909b28b27e8cd3d184d1c76edd117daf2ec",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 26
+    },
+    {
+      "condition": "Q4_core_only",
+      "seed": 789,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/core_only/seed_789/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "066b0db662c856b18e39691f651dd42f37b205c358c03aedec687ddb90acdf3c",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 29
+    },
+    {
+      "condition": "Q4_core_only",
+      "seed": 2026,
+      "checkpoint": "/content/EASG_Project/experiments/Q4_relation_ablation/core_only/seed_2026/M4_gnn_gru_best.pt",
+      "checkpoint_sha256": "8043f6ccbe7b216af5ebc3d06b79c03434518d53fdf7680c2e548417de0d1387",
+      "parameters_total": 703752,
+      "vocabularies_sha256": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+      "best_epoch": 18
+    }
+  ],
+  "note": "Q3-100 rows alias the Q1 full-data parameter-matched M3/M4 test results; no duplicate inference was performed.",
+  "calibration_note": "Joint confidence is the product of independent verb/noun head max probabilities (factorized approximation). Metrics are descriptive on the held-out test set; do not use them for model tuning."
+}
