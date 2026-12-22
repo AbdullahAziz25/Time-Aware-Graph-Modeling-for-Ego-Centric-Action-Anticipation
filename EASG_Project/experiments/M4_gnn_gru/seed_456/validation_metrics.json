@@ -1,0 +1,22 @@
+{
+  "samples": 800,
+  "validation_loss": 6.370788097381592,
+  "verb_coverage_count": 765,
+  "verb_coverage": 0.95625,
+  "verb_top1_accuracy_covered": 0.27058823529411763,
+  "verb_top5_accuracy_covered": 0.5869281045751634,
+  "verb_macro_f1_covered": 0.0689739733191316,
+  "noun_coverage_count": 654,
+  "noun_coverage": 0.8175,
+  "noun_top1_accuracy_covered": 0.37155963302752293,
+  "noun_top5_accuracy_covered": 0.6207951070336392,
+  "noun_macro_f1_covered": 0.15369261464870138,
+  "joint_coverage_count": 640,
+  "joint_coverage": 0.8,
+  "joint_top1_accuracy_covered": 0.1234375,
+  "joint_top1_accuracy_all_targets": 0.09875,
+  "best_epoch": 19,
+  "best_validation_loss": 6.370788097381592,
+  "max_history": 256,
+  "gnn_layers": 2
+}
