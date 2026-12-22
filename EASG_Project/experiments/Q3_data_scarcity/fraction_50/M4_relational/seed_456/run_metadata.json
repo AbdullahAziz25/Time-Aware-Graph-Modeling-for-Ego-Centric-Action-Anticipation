@@ -1,0 +1,37 @@
+{
+  "seed": 456,
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "python_version": "3.13.18",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "cudnn_version": 92400,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": true,
+  "cublas_workspace_config": ":4096:8",
+  "parameters_total": 677198,
+  "parameters_trainable": 677198,
+  "processed_data_sha256": {
+    "vocabularies.json": "58af0af9de684a5f75ad9c111363967ba3253f86d5bc91f8a64f2f228c18aba4",
+    "sequences_train.jsonl": "82844c7be7e48e485b51be3b4ea1730a4e3e8f8370dee8c2479899e4da676ce5",
+    "sequences_val.jsonl": "5371e9dde30792180e9d252a2ec017f56450ac7d4cb07bab8d38e2535c7aede8"
+  },
+  "arguments": {
+    "processed_dir": "/content/EASG_Project/data/Q3_subsets/fraction_50",
+    "output_dir": "/content/EASG_Project/experiments/Q3_data_scarcity/fraction_50/M4_relational/seed_456",
+    "batch_size": 128,
+    "epochs": 100,
+    "patience": 8,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "embedding_dim": 64,
+    "hidden_dim": 128,
+    "gnn_layers": 2,
+    "dropout": 0.4,
+    "gru_layers": 1,
+    "max_history": 256,
+    "top_k": 5,
+    "seed": 456
+  }
+}
