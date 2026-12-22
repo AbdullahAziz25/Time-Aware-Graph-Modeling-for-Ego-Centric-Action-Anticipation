@@ -1,0 +1,79 @@
+Device: cuda
+Trainable parameters: 703752
+Deterministic algorithms: True
+========== DATASET SAMPLES ==========
+Train: {'clips': 154, 'single_target_events': 4383, 'prediction_samples': 4229, 'first_event_targets_skipped': 154, 'ambiguous_events': 4, 'events_without_target': 10, 'verb_oov_samples': 0, 'noun_oov_samples': 0}
+Validation: {'clips': 34, 'single_target_events': 834, 'prediction_samples': 800, 'first_event_targets_skipped': 34, 'ambiguous_events': 0, 'events_without_target': 1, 'verb_oov_samples': 35, 'noun_oov_samples': 146}
+M4 input: chronological history of complete event triplet graphs.
+M4 graph encoder: relation-aware message passing with directed/reverse edge indicators.
+Q4 ablation: no_spatial
+Excluded relations: ['against', 'around', 'between', 'in', 'inside', 'into', 'near', 'on', 'through', 'to', 'towards', 'under']
+Retained relations: ['<UNK>', 'dobj', 'from', 'verb', 'with']
+M4 temporal encoder: GRU over event graph embeddings; no elapsed-time features.
+Maximum history length: 256
+GNN message-passing layers: 2
+Epoch 001/100 | train_loss=9.3005 | val_loss=8.6218 | verb_top1=0.2144 | noun_top1=0.0459 | joint=0.0250
+Epoch 002/100 | train_loss=8.1452 | val_loss=8.2977 | verb_top1=0.2549 | noun_top1=0.0596 | joint=0.0281
+Epoch 003/100 | train_loss=7.5324 | val_loss=8.0243 | verb_top1=0.2680 | noun_top1=0.1254 | joint=0.0391
+Epoch 004/100 | train_loss=6.9944 | val_loss=7.7571 | verb_top1=0.2627 | noun_top1=0.1422 | joint=0.0375
+Epoch 005/100 | train_loss=6.5684 | val_loss=7.4853 | verb_top1=0.2719 | noun_top1=0.1697 | joint=0.0469
+Epoch 006/100 | train_loss=6.2076 | val_loss=7.2747 | verb_top1=0.2876 | noun_top1=0.2309 | joint=0.0859
+Epoch 007/100 | train_loss=5.9307 | val_loss=7.0110 | verb_top1=0.2837 | noun_top1=0.2966 | joint=0.1094
+Epoch 008/100 | train_loss=5.6842 | val_loss=6.8986 | verb_top1=0.2732 | noun_top1=0.3303 | joint=0.1031
+Epoch 009/100 | train_loss=5.4687 | val_loss=6.7782 | verb_top1=0.2915 | noun_top1=0.3517 | joint=0.1125
+Epoch 010/100 | train_loss=5.2809 | val_loss=6.7993 | verb_top1=0.2732 | noun_top1=0.3410 | joint=0.1141
+Epoch 011/100 | train_loss=5.1455 | val_loss=6.6273 | verb_top1=0.2758 | noun_top1=0.3700 | joint=0.1187
+Epoch 012/100 | train_loss=4.9905 | val_loss=6.5766 | verb_top1=0.2719 | noun_top1=0.3593 | joint=0.1125
+Epoch 013/100 | train_loss=4.8414 | val_loss=6.5213 | verb_top1=0.2771 | noun_top1=0.3716 | joint=0.1187
+Epoch 014/100 | train_loss=4.7325 | val_loss=6.5283 | verb_top1=0.2824 | noun_top1=0.3578 | joint=0.1172
+Epoch 015/100 | train_loss=4.6192 | val_loss=6.4655 | verb_top1=0.2654 | noun_top1=0.3578 | joint=0.1109
+Epoch 016/100 | train_loss=4.5460 | val_loss=6.4750 | verb_top1=0.2810 | noun_top1=0.3532 | joint=0.1125
+Epoch 017/100 | train_loss=4.4487 | val_loss=6.5203 | verb_top1=0.2732 | noun_top1=0.3517 | joint=0.1141
+Epoch 018/100 | train_loss=4.3391 | val_loss=6.4493 | verb_top1=0.2810 | noun_top1=0.3884 | joint=0.1234
+Epoch 019/100 | train_loss=4.2621 | val_loss=6.4842 | verb_top1=0.2771 | noun_top1=0.3639 | joint=0.1203
+Epoch 020/100 | train_loss=4.1880 | val_loss=6.4749 | verb_top1=0.2654 | noun_top1=0.3823 | joint=0.1094
+Epoch 021/100 | train_loss=4.1540 | val_loss=6.4480 | verb_top1=0.2797 | noun_top1=0.3960 | joint=0.1297
+Epoch 022/100 | train_loss=4.0767 | val_loss=6.4128 | verb_top1=0.2680 | noun_top1=0.3930 | joint=0.1141
+Epoch 023/100 | train_loss=4.0220 | val_loss=6.4245 | verb_top1=0.2641 | noun_top1=0.3884 | joint=0.1187
+Epoch 024/100 | train_loss=3.9159 | val_loss=6.4411 | verb_top1=0.2654 | noun_top1=0.3838 | joint=0.1078
+Epoch 025/100 | train_loss=3.8984 | val_loss=6.5127 | verb_top1=0.2405 | noun_top1=0.3853 | joint=0.1141
+Epoch 026/100 | train_loss=3.8602 | val_loss=6.5213 | verb_top1=0.2510 | noun_top1=0.3853 | joint=0.1078
+Epoch 027/100 | train_loss=3.8165 | val_loss=6.4534 | verb_top1=0.2575 | noun_top1=0.4083 | joint=0.1031
+Epoch 028/100 | train_loss=3.7350 | val_loss=6.5178 | verb_top1=0.2784 | noun_top1=0.3792 | joint=0.1219
+Epoch 029/100 | train_loss=3.7275 | val_loss=6.5700 | verb_top1=0.2601 | noun_top1=0.3807 | joint=0.1078
+Epoch 030/100 | train_loss=3.6572 | val_loss=6.5303 | verb_top1=0.2641 | noun_top1=0.4021 | joint=0.1156
+Early stopping at epoch 30; best epoch was 22.
+
+========== M4 BEST VALIDATION RESULTS ==========
+samples: 800
+validation_loss: 6.4128
+validation_verb_loss_covered: 3.3607
+validation_noun_loss_covered: 3.0521
+verb_coverage_count: 765
+verb_coverage: 0.9563
+verb_top1_accuracy_covered: 0.2680
+verb_top5_accuracy_covered: 0.5660
+verb_macro_f1_covered: 0.0137
+verb_macro_f1_num_labels: 195
+verb_macro_f1_supported_classes: 0.0404
+noun_coverage_count: 654
+noun_coverage: 0.8175
+noun_top1_accuracy_covered: 0.3930
+noun_top5_accuracy_covered: 0.6284
+noun_macro_f1_covered: 0.0494
+noun_macro_f1_num_labels: 259
+noun_macro_f1_supported_classes: 0.1880
+joint_coverage_count: 640
+joint_coverage: 0.8000
+joint_top1_accuracy_covered: 0.1141
+joint_top1_accuracy_all_targets: 0.0912
+best_epoch: 22
+best_validation_loss: 6.4128
+max_history: 256
+gnn_layers: 2
+q4_ablation: no_spatial
+excluded_relations: ['against', 'around', 'between', 'in', 'inside', 'into', 'near', 'on', 'through', 'to', 'towards', 'under']
+retained_relations: ['<UNK>', 'dobj', 'from', 'verb', 'with']
+Saved checkpoint: /content/EASG_Project/experiments/Q4_relation_ablation/no_spatial/seed_789/M4_gnn_gru_best.pt
+Saved metrics: /content/EASG_Project/experiments/Q4_relation_ablation/no_spatial/seed_789/validation_metrics.json
+Test set was not evaluated.
