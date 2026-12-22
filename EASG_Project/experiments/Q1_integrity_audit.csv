@@ -1,0 +1,6 @@
+seed,M3_parameters,M4_parameters,relative_gap_pct,M3_hidden_dim,M4_hidden_dim,environment_match,shared_settings_match,data_hash_match
+42,703321,703752,0.061243165205924814,287,128,True,True,True
+123,703321,703752,0.061243165205924814,287,128,True,True,True
+456,703321,703752,0.061243165205924814,287,128,True,True,True
+789,703321,703752,0.061243165205924814,287,128,True,True,True
+2026,703321,703752,0.061243165205924814,287,128,True,True,True
