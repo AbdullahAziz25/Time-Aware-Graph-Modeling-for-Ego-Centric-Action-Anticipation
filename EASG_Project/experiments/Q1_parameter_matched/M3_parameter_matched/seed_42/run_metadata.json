@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "python_version": "3.13.18",
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "cudnn_version": 92400,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": true,
+  "cublas_workspace_config": ":4096:8",
+  "parameters_total": 703321,
+  "parameters_trainable": 703321,
+  "processed_data_sha256": {
+    "vocabularies.json": "883604f408072bd3f5d46ce4cc209aed6a48da911ef21029cfb071bbc5307c53",
+    "sequences_train.jsonl": "38d218bfcf246d1644e1d4cabd6662fe03187a062ca8912e0a890c4bd38d5820",
+    "sequences_val.jsonl": "5371e9dde30792180e9d252a2ec017f56450ac7d4cb07bab8d38e2535c7aede8"
+  },
+  "arguments": {
+    "processed_dir": "/content/EASG_Project/data/processed",
+    "output_dir": "/content/EASG_Project/experiments/Q1_parameter_matched/M3_parameter_matched/seed_42",
+    "batch_size": 128,
+    "epochs": 100,
+    "patience": 8,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "embedding_dim": 64,
+    "hidden_dim": 287,
+    "dropout": 0.4,
+    "num_layers": 1,
+    "max_history": 256,
+    "top_k": 5,
+    "seed": 42
+  }
+}
