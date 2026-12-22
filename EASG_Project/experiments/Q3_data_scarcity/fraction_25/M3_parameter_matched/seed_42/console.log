@@ -1,0 +1,56 @@
+Device: cuda
+Trainable parameters: 623033
+Deterministic algorithms: True
+========== DATASET SAMPLES ==========
+Train: {'clips': 38, 'single_target_events': 1071, 'prediction_samples': 1033, 'first_event_targets_skipped': 38, 'ambiguous_events': 1, 'events_without_target': 0, 'verb_oov_samples': 0, 'noun_oov_samples': 0}
+Validation: {'clips': 34, 'single_target_events': 834, 'prediction_samples': 800, 'first_event_targets_skipped': 34, 'ambiguous_events': 0, 'events_without_target': 1, 'verb_oov_samples': 85, 'noun_oov_samples': 307}
+M3 input: chronological history of symbolic verb-noun event representations.
+M3 excludes graph relation labels and elapsed-time features.
+Maximum history length: 256
+Epoch 001/100 | train_loss=8.8077 | val_loss=8.1917 | verb_top1=0.1650 | noun_top1=0.0690 | joint=0.0402
+Epoch 002/100 | train_loss=6.9968 | val_loss=7.7389 | verb_top1=0.2881 | noun_top1=0.0892 | joint=0.0402
+Epoch 003/100 | train_loss=6.1614 | val_loss=7.5039 | verb_top1=0.3007 | noun_top1=0.1623 | joint=0.0625
+Epoch 004/100 | train_loss=5.5595 | val_loss=7.3722 | verb_top1=0.2909 | noun_top1=0.2008 | joint=0.0737
+Epoch 005/100 | train_loss=5.0403 | val_loss=7.2849 | verb_top1=0.2881 | noun_top1=0.2110 | joint=0.0759
+Epoch 006/100 | train_loss=4.6198 | val_loss=7.2441 | verb_top1=0.2923 | noun_top1=0.2292 | joint=0.0781
+Epoch 007/100 | train_loss=4.2625 | val_loss=7.2063 | verb_top1=0.2853 | noun_top1=0.2373 | joint=0.0714
+Epoch 008/100 | train_loss=3.9628 | val_loss=7.1789 | verb_top1=0.2769 | noun_top1=0.2454 | joint=0.0692
+Epoch 009/100 | train_loss=3.6812 | val_loss=7.1886 | verb_top1=0.2573 | noun_top1=0.2576 | joint=0.0737
+Epoch 010/100 | train_loss=3.4550 | val_loss=7.2398 | verb_top1=0.2448 | noun_top1=0.2637 | joint=0.0714
+Epoch 011/100 | train_loss=3.2746 | val_loss=7.2547 | verb_top1=0.2434 | noun_top1=0.2556 | joint=0.0647
+Epoch 012/100 | train_loss=3.0541 | val_loss=7.3374 | verb_top1=0.2322 | noun_top1=0.2515 | joint=0.0692
+Epoch 013/100 | train_loss=2.9073 | val_loss=7.4131 | verb_top1=0.2168 | noun_top1=0.2495 | joint=0.0647
+Epoch 014/100 | train_loss=2.7463 | val_loss=7.5525 | verb_top1=0.1902 | noun_top1=0.2333 | joint=0.0670
+Epoch 015/100 | train_loss=2.6528 | val_loss=7.5439 | verb_top1=0.2014 | noun_top1=0.2333 | joint=0.0625
+Epoch 016/100 | train_loss=2.4648 | val_loss=7.6666 | verb_top1=0.1762 | noun_top1=0.2272 | joint=0.0625
+Early stopping at epoch 16; best epoch was 8.
+
+========== M3 BEST VALIDATION RESULTS ==========
+samples: 800
+validation_loss: 7.1789
+validation_verb_loss_covered: 3.2377
+validation_noun_loss_covered: 3.9412
+verb_coverage_count: 715
+verb_coverage: 0.8938
+verb_top1_accuracy_covered: 0.2769
+verb_top5_accuracy_covered: 0.5343
+verb_macro_f1_covered: 0.0342
+verb_macro_f1_num_labels: 102
+verb_macro_f1_supported_classes: 0.0697
+noun_coverage_count: 493
+noun_coverage: 0.6162
+noun_top1_accuracy_covered: 0.2454
+noun_top5_accuracy_covered: 0.3935
+noun_macro_f1_covered: 0.0435
+noun_macro_f1_num_labels: 137
+noun_macro_f1_supported_classes: 0.1325
+joint_coverage_count: 448
+joint_coverage: 0.5600
+joint_top1_accuracy_covered: 0.0692
+joint_top1_accuracy_all_targets: 0.0387
+best_epoch: 8
+best_validation_loss: 7.1789
+max_history: 256
+Saved checkpoint: /content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M3_parameter_matched/seed_42/M3_flat_gru_best.pt
+Saved metrics: /content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M3_parameter_matched/seed_42/validation_metrics.json
+Test set was not evaluated.
