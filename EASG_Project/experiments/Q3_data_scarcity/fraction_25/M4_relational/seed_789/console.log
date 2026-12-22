@@ -1,0 +1,79 @@
+Device: cuda
+Trainable parameters: 657137
+Deterministic algorithms: True
+========== DATASET SAMPLES ==========
+Train: {'clips': 38, 'single_target_events': 1071, 'prediction_samples': 1033, 'first_event_targets_skipped': 38, 'ambiguous_events': 1, 'events_without_target': 0, 'verb_oov_samples': 0, 'noun_oov_samples': 0}
+Validation: {'clips': 34, 'single_target_events': 834, 'prediction_samples': 800, 'first_event_targets_skipped': 34, 'ambiguous_events': 0, 'events_without_target': 1, 'verb_oov_samples': 85, 'noun_oov_samples': 307}
+M4 input: chronological history of complete event triplet graphs.
+M4 graph encoder: relation-aware message passing with directed/reverse edge indicators.
+M4 temporal encoder: GRU over event graph embeddings; no elapsed-time features.
+Maximum history length: 256
+GNN message-passing layers: 2
+Epoch 001/100 | train_loss=9.0809 | val_loss=8.4712 | verb_top1=0.1580 | noun_top1=0.0507 | joint=0.0357
+Epoch 002/100 | train_loss=8.1729 | val_loss=8.1417 | verb_top1=0.1580 | noun_top1=0.0548 | joint=0.0379
+Epoch 003/100 | train_loss=7.7499 | val_loss=8.1220 | verb_top1=0.1594 | noun_top1=0.0588 | joint=0.0402
+Epoch 004/100 | train_loss=7.4676 | val_loss=8.0201 | verb_top1=0.1664 | noun_top1=0.0791 | joint=0.0335
+Epoch 005/100 | train_loss=7.2110 | val_loss=7.9239 | verb_top1=0.2182 | noun_top1=0.0791 | joint=0.0201
+Epoch 006/100 | train_loss=7.0047 | val_loss=7.8217 | verb_top1=0.2462 | noun_top1=0.0791 | joint=0.0268
+Epoch 007/100 | train_loss=6.8035 | val_loss=7.7459 | verb_top1=0.2545 | noun_top1=0.0791 | joint=0.0335
+Epoch 008/100 | train_loss=6.6050 | val_loss=7.7562 | verb_top1=0.2671 | noun_top1=0.0974 | joint=0.0558
+Epoch 009/100 | train_loss=6.3926 | val_loss=7.6225 | verb_top1=0.2867 | noun_top1=0.0953 | joint=0.0469
+Epoch 010/100 | train_loss=6.1837 | val_loss=7.5467 | verb_top1=0.2727 | noun_top1=0.1176 | joint=0.0513
+Epoch 011/100 | train_loss=6.0183 | val_loss=7.5846 | verb_top1=0.2685 | noun_top1=0.1116 | joint=0.0513
+Epoch 012/100 | train_loss=5.8484 | val_loss=7.4869 | verb_top1=0.2965 | noun_top1=0.1339 | joint=0.0625
+Epoch 013/100 | train_loss=5.7079 | val_loss=7.4370 | verb_top1=0.2909 | noun_top1=0.1197 | joint=0.0558
+Epoch 014/100 | train_loss=5.5439 | val_loss=7.3446 | verb_top1=0.3021 | noun_top1=0.1359 | joint=0.0603
+Epoch 015/100 | train_loss=5.3851 | val_loss=7.3515 | verb_top1=0.3091 | noun_top1=0.1379 | joint=0.0625
+Epoch 016/100 | train_loss=5.2166 | val_loss=7.3171 | verb_top1=0.3063 | noun_top1=0.1684 | joint=0.0759
+Epoch 017/100 | train_loss=5.0977 | val_loss=7.2961 | verb_top1=0.2839 | noun_top1=0.1826 | joint=0.0848
+Epoch 018/100 | train_loss=4.9191 | val_loss=7.2081 | verb_top1=0.2853 | noun_top1=0.1562 | joint=0.0692
+Epoch 019/100 | train_loss=4.8108 | val_loss=7.1992 | verb_top1=0.2797 | noun_top1=0.1663 | joint=0.0759
+Epoch 020/100 | train_loss=4.6794 | val_loss=7.1798 | verb_top1=0.2727 | noun_top1=0.1724 | joint=0.0826
+Epoch 021/100 | train_loss=4.5781 | val_loss=7.1283 | verb_top1=0.2993 | noun_top1=0.1886 | joint=0.0781
+Epoch 022/100 | train_loss=4.4687 | val_loss=7.1158 | verb_top1=0.2979 | noun_top1=0.1684 | joint=0.0714
+Epoch 023/100 | train_loss=4.3379 | val_loss=7.0813 | verb_top1=0.3007 | noun_top1=0.1866 | joint=0.0871
+Epoch 024/100 | train_loss=4.2474 | val_loss=7.0920 | verb_top1=0.2895 | noun_top1=0.2028 | joint=0.0871
+Epoch 025/100 | train_loss=4.1836 | val_loss=7.1057 | verb_top1=0.2951 | noun_top1=0.2089 | joint=0.0826
+Epoch 026/100 | train_loss=4.0644 | val_loss=7.1390 | verb_top1=0.2713 | noun_top1=0.2110 | joint=0.0781
+Epoch 027/100 | train_loss=3.9730 | val_loss=7.1933 | verb_top1=0.2755 | noun_top1=0.2191 | joint=0.0737
+Epoch 028/100 | train_loss=3.9320 | val_loss=7.0350 | verb_top1=0.2741 | noun_top1=0.2150 | joint=0.0915
+Epoch 029/100 | train_loss=3.8583 | val_loss=7.0560 | verb_top1=0.2476 | noun_top1=0.1907 | joint=0.0848
+Epoch 030/100 | train_loss=3.7981 | val_loss=7.1204 | verb_top1=0.2867 | noun_top1=0.2028 | joint=0.0781
+Epoch 031/100 | train_loss=3.7292 | val_loss=7.1167 | verb_top1=0.2601 | noun_top1=0.1968 | joint=0.0848
+Epoch 032/100 | train_loss=3.6709 | val_loss=7.1216 | verb_top1=0.2699 | noun_top1=0.2089 | joint=0.0871
+Epoch 033/100 | train_loss=3.6178 | val_loss=7.1134 | verb_top1=0.2825 | noun_top1=0.2211 | joint=0.0938
+Epoch 034/100 | train_loss=3.5314 | val_loss=7.2904 | verb_top1=0.2252 | noun_top1=0.2191 | joint=0.0781
+Epoch 035/100 | train_loss=3.4794 | val_loss=7.2771 | verb_top1=0.2168 | noun_top1=0.2312 | joint=0.0714
+Epoch 036/100 | train_loss=3.4156 | val_loss=7.1441 | verb_top1=0.2503 | noun_top1=0.2231 | joint=0.0915
+Early stopping at epoch 36; best epoch was 28.
+
+========== M4 BEST VALIDATION RESULTS ==========
+samples: 800
+validation_loss: 7.0350
+validation_verb_loss_covered: 3.1197
+validation_noun_loss_covered: 3.9153
+verb_coverage_count: 715
+verb_coverage: 0.8938
+verb_top1_accuracy_covered: 0.2741
+verb_top5_accuracy_covered: 0.5510
+verb_macro_f1_covered: 0.0309
+verb_macro_f1_num_labels: 102
+verb_macro_f1_supported_classes: 0.0631
+noun_coverage_count: 493
+noun_coverage: 0.6162
+noun_top1_accuracy_covered: 0.2150
+noun_top5_accuracy_covered: 0.4118
+noun_macro_f1_covered: 0.0382
+noun_macro_f1_num_labels: 137
+noun_macro_f1_supported_classes: 0.1163
+joint_coverage_count: 448
+joint_coverage: 0.5600
+joint_top1_accuracy_covered: 0.0915
+joint_top1_accuracy_all_targets: 0.0512
+best_epoch: 28
+best_validation_loss: 7.0350
+max_history: 256
+gnn_layers: 2
+Saved checkpoint: /content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M4_relational/seed_789/M4_gnn_gru_best.pt
+Saved metrics: /content/EASG_Project/experiments/Q3_data_scarcity/fraction_25/M4_relational/seed_789/validation_metrics.json
+Test set was not evaluated.
